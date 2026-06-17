@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Cores e Gradiente */
+.gradiente {
+    background: linear-gradient(to right, blue, purple);
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+/* Tipografia */
+.tipografia h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.tipografia p {
+    font-size: 20px;
+}
+
+/* Espaçamento */
+.espacamento {
+    background: #ddd;
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+/* Borda */
+.borda {
+    border: 5px solid red;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Blob */
+.blob {
+    width: 150px;
+    height: 150px;
+    background: orange;
+    border-radius: 60% 40% 70% 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
